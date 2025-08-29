@@ -1,0 +1,110 @@
+.footer {
+  background: #f9f9f9;
+  padding: 30px 20px;
+  font-size: 14px;
+  color: #333;
+}
+
+.footer-links {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.footer-column {
+  flex: 1 1 200px;
+}
+
+.footer-title {
+  font-weight: bold;
+  margin-bottom: 12px;
+  margin-left: 150px;
+}
+
+.see-all {
+  color: green;
+  font-size: 12px;
+  margin-left: 8px;
+  cursor: pointer;
+}
+
+.footer-list1 {
+  list-style: none;
+  padding: 0;
+  margin-left: 150px;
+  columns: 3;  /* Makes lists into 2 columns */
+}
+.footer-list2 {
+  list-style: none;
+  padding: 0;
+  margin-right: 80px;
+  columns: 3;  /* Makes lists into 2 columns */
+}
+
+.footer-title2 {
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.footer-list li {
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.footer-list2  a{
+  text-decoration: none;
+  color: black;
+}
+
+.footer-list li:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #ddd;
+  padding-top: 15px;
+  margin-top: 15px;
+}
+
+.footer-apps {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.app-badge {
+  height: 40px;
+  cursor: pointer;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  justify-content: center; /* or flex-end or flex-start */
+  margin-top: 20px;
+}
+
+.social-icons a {
+  color: #333;
+  font-size: 24px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #007bff;
+}
+
+
+
+
+.footer-disclaimer {
+  font-size: 12px;
+  color: #777;
+  margin-top: 20px;
+  line-height: 1.4;
+}

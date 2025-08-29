@@ -1,0 +1,144 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background: white;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+}
+
+.logo img {
+  width: 90px;
+  /* margin-right: -150px; */
+}
+
+.location {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 20px;
+  cursor: pointer;
+  margin-left: -280px;
+  font-weight: 700;
+}
+
+
+/* its working----------------- */
+
+
+.search-wrapper {
+  position: relative;
+  width: 400px;
+  margin-left: -280px;
+  cursor: pointer;
+}
+
+.search-box-with-scroll {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-color: #f1f1f1;
+  padding: 10px 15px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.search-icon {
+  margin-right: 10px;
+  font-size: 18px;
+  color: #888;
+  z-index: 2;
+  
+}
+
+.search-input {
+  border: none;
+  background: transparent;
+  width: 100%;
+  font-size: 16px;
+  outline: none;
+  z-index: 2;
+  position: relative;
+  color: black;
+}
+
+.scrolling-placeholder {
+  position: absolute;
+  left: 45px;
+  top: 50%;
+  transform: translateY(-50%);
+  overflow: hidden;
+  height: 20px;
+  width: calc(100% - 50px);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.scrolling-text {
+  display: flex;
+  flex-direction: column;
+  animation: scrollPlaceholder 14s linear infinite;
+}
+
+.scroll-item {
+  height: 20px;
+   margin-bottom: 15px;
+  color: #999;
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+/* Continuous scroll keyframes */
+@keyframes scrollPlaceholder {
+  0% {
+    transform: translateY(0%);
+  }
+  100% {
+    transform: translateY(-50%);
+  }
+}
+
+
+ 
+
+.user-cart {
+  display: flex;
+  align-items: center;
+  /* gap: 10px; */
+}
+
+.username{
+  margin-right: 30px;
+}
+
+
+.login-btn button{
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: none;
+  border: 1px solid grey;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 18px;
+  margin-right: 30px;
+  padding: 8px 20px;
+}
+
+.cart {
+  position: relative;
+  margin-right: 80px;
+}
+
+.cart img {
+  position: absolute;
+  top: -20px;
+  color: white;
+  padding: 2px 2px;
+  font-size: 10px;
+  width: 40px;
+
+}
+

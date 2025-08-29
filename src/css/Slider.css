@@ -1,0 +1,52 @@
+.slider img{
+    width: 80%;
+    margin-left: 150px;
+}
+.sliderMain {
+    display: flex;
+}
+.sliderMain .slider2 img {
+    width: 65%;
+    margin-left: 160px;
+}
+.sliderMain .slider3 img {
+    width: 67%;
+    margin-right: 150px;
+    margin-left: -15px;
+}
+.sliderMain .slider4 img {
+    width: 72%;
+    margin-right: 250px;
+    margin-left: -175px;
+}
+
+
+
+
+.slone img{
+    width: 100%;
+}
+
+
+
+.sltwo img{
+    width: 100%;
+}
+
+
+.slthree img{
+    width: 100%;
+}
+
+
+.slfour img{
+    width: 100%;
+}
+
+.slidemain{
+  /* margin-top: -60px; */
+  margin-left: 130px;
+  margin-right: 100px;
+  display: flex;
+  justify-content: center;
+}

@@ -1,0 +1,80 @@
+.box1{
+    width: 24%;
+    border: 1px solid black;
+    margin-bottom: 10px;
+    text-align: center;
+    margin-left: 8px;
+}
+.main{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+h6{
+    text-align: right;
+    font-size: 15px;
+    margin-top: -30px;
+    margin-left: 100px;
+}
+
+
+
+
+
+
+
+.carousel-wrapper {
+  /* position: relative; */
+  display: flex;
+  align-items: center;
+  margin-left: 100px;
+  margin-right: 100px;
+}
+
+.carousel-scroll {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 10px 0;
+}
+
+.carousel-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.box1 {
+  flex: 0 0 auto;
+  width: 180px;
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 8px;
+  background: white;
+  text-align: center;
+  cursor: pointer;
+
+}
+
+.scroll-btn {
+  background: #eee;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 100%;
+  padding-bottom: 3px;
+}
+h6{
+    text-align: right;
+    font-size: 20px;
+    margin-top: -30px;
+    margin-right: 150px;
+    color: green;
+    text-decoration: underline;
+  cursor: pointer;
+
+}
+h1{
+    margin-left: 120px;
+    font-size: 28px;
+    font-weight: bold;
+}
